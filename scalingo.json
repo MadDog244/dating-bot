@@ -1,4 +1,5 @@
 {
   "name": "dating-visual-novel-bot",
-  "stack": "scalingo-22"
+  "stack": "scalingo-22",
+  "buildpacks": []
 }
