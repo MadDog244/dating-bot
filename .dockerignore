@@ -1,6 +1,0 @@
-.git
-__pycache__
-*.db
-.env
-README.md
-setup.py
